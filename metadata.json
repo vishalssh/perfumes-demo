@@ -1,0 +1,6 @@
+{
+  "name": "RiiFFS Parfums",
+  "description": "Luxury Arabian and contemporary fine fragrances inspired by Dubai perfumery. Browse Extrait and Eau de Parfum collections in English and Arabic with instant multi-currency pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
